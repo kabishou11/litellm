@@ -774,6 +774,7 @@ export interface paths {
          *     {
          *         "alerting": _alerting,
          *         "litellm.callbacks": litellm_callbacks,
+         *         "litellm.callbacks_detail": callback_details,
          *         "litellm.input_callback": litellm_input_callbacks,
          *         "litellm.failure_callback": litellm_failure_callbacks,
          *         "litellm.success_callback": litellm_success_callbacks,
@@ -15732,6 +15733,7 @@ export interface paths {
          *     {
          *         "alerting": _alerting,
          *         "litellm.callbacks": litellm_callbacks,
+         *         "litellm.callbacks_detail": callback_details,
          *         "litellm.input_callback": litellm_input_callbacks,
          *         "litellm.failure_callback": litellm_failure_callbacks,
          *         "litellm.success_callback": litellm_success_callbacks,
